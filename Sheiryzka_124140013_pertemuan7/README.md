@@ -99,9 +99,9 @@ Tes mencakup relasi produk-kategori, validasi Marshmallow, operasi CRUD, soft de
 
 ## Bukti Screenshot dari VS Code
 
-[alt text](screenshots/vscode-categories.png)
-[alt text](screenshots/vscode-products.png)
-[alt text](screenshots/vscode-pytest.png)
+![alt text](screenshots/vscode-categories.png)
+![alt text](screenshots/vscode-products.png)
+![alt text](screenshots/vscode-pytest.png)
 
 ## Struktur
 
