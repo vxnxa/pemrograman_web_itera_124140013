@@ -99,9 +99,9 @@ Tes mencakup relasi produk-kategori, validasi Marshmallow, operasi CRUD, soft de
 
 ## Bukti Screenshot dari VS Code
 
-- GET kategori: [screenshots/vscode-categories.png](screenshots/vscode-categories.png)
-- GET produk dan harga IDR: [screenshots/vscode-products.png](screenshots/vscode-products.png)
-- Hasil pytest: [screenshots/vscode-pytest.png](screenshots/vscode-pytest.png)
+[screenshots/vscode-categories.png](screenshots/vscode-categories.png)
+[screenshots/vscode-products.png](screenshots/vscode-products.png)
+[screenshots/vscode-pytest.png](screenshots/vscode-pytest.png)
 
 ## Struktur
 
