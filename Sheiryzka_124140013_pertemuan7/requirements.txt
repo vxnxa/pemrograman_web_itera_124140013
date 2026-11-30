@@ -1,0 +1,13 @@
+pyramid>=2.0.2,<3
+pyramid-debugtoolbar>=4.12,<5
+pyramid-retry>=2.1,<3
+pyramid-tm>=2.6,<3
+waitress>=3.0,<4
+SQLAlchemy>=2.0.31,<3
+psycopg2-binary>=2.9.10,<3
+alembic>=1.13,<2
+marshmallow>=3.19,<4
+python-dotenv>=1.0,<2
+pytest>=7.4,<9
+WebTest>=3.0,<4
+zope.sqlalchemy>=3.1,<4
