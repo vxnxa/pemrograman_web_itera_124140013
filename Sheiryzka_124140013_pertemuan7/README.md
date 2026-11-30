@@ -111,7 +111,3 @@ Tes mencakup relasi produk-kategori, validasi Marshmallow, operasi CRUD, soft de
 - `products_api/views/`: endpoint Pyramid
 - `products_api/alembic/`: environment dan migrasi Alembic
 - `tests/`: tes endpoint menggunakan WebTest
-
-## Troubleshooting PostgreSQL
-
-Akun aplikasi `pyramid_user` pada mesin pengembangan tidak memiliki hak `CREATEDB`, dan kredensial role administrator `postgres` yang dicoba tidak diterima. Agar tetap dapat menguji PostgreSQL tanpa mengubah tabel Pertemuan 6, konfigurasi lokal menggunakan schema `products_api` di database `pyramid_mahasiswa`. Untuk membuat database `products_api_db` terpisah, jalankan SQL di atas menggunakan akun administrator yang benar. Jangan menaruh password admin di repositori.
